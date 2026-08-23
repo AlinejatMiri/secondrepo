@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <% if (data){ %>
+    <div class="code">
+        <p><%= data.catptcha_code %></p>
+    </div>
+    <div class="value">
+        <p><%= data.catptcha_value %></p>
+    </div>
+    <div class="url">
+       <img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);transition: background-color 300ms;" src=<%= data.captcha_mage %>>
+    </div>
+    <%}else{  %>
+        <p>no captcha added</p>
+        <% } %>
+
+</body>
+</html>
